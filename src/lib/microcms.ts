@@ -7,10 +7,14 @@ const client = createClient({
 });
 
 // 型定義
+type Eyecatch = {
+  url: string;
+};
+
 export type Blog = {
   title: string;
   content: string;
-  eyecatch: string;
+  eyecatch: Eyecatch;
 } & MicroCMSListContent;
 
 // APIの呼び出し

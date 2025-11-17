@@ -34,7 +34,7 @@ body {
   margin: 0;
   padding: 0;
   text-align: left;
-  background: linear-gradient(var(--gray-gradient)) no-repeat;
+  background: rgb(var(--gray-light));
   background-size: 100% 600px;
   word-wrap: break-word;
   overflow-wrap: break-word;
@@ -58,21 +58,24 @@ h6 {
   color: rgb(var(--black));
   line-height: 1.2;
 }
-h1 {
-  font-size: 3.052em;
+.article h1 {
+  font-size: 2.1em;
 }
-h2 {
-  font-size: 2.441em;
+.article h2 {
+  font-size: 1.8em;
+  padding: 0.05rem 1rem;
+  border-left: 3px solid blue;
 }
-h3 {
-  font-size: 1.953em;
+.article h3 {
+  font-size: 1.5em;
 }
-h4 {
-  font-size: 1.563em;
+.article h4 {
+  font-size: 1.3em;
 }
-h5 {
+.article h5 {
   font-size: 1.25em;
 }
+
 strong,
 b {
   font-weight: 700;
@@ -129,7 +132,7 @@ li {
 }
 @media (max-width: 720px) {
   body {
-    font-size: 18px;
+    font-size: 12px;
   }
   main {
     padding: 1em;
